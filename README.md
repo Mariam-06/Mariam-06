@@ -1,5 +1,5 @@
 
-# Hi, I'm Mariem! 👋
+# Hi, I'm Mariam! 👋
 
 ### Computer Engineering Graduate · Data Science & AI
 
